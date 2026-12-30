@@ -106,6 +106,7 @@ Software that repeats trades from one account in others, for people who run seve
 - [Copygram](https://copygram.app) - Cloud copier that takes trades from Tradovate, NinjaTrader, MT4, MT5, TradingView or Telegram.
 - [PickMyTrade](https://pickmytrade.trade/) - Sends TradingView strategies to futures, forex and options brokers and copies them across accounts.
 - [Finestel](https://finestel.com) - Non-custodial copier and multi-account terminal for crypto exchanges.
+- [TPcopier](https://tpcopier.com) - Cloud copier that repeats Telegram signals, TradingView alerts and trades of another account on MT4 and MT5 accounts.
 
 ## Open-Source Copiers
 
