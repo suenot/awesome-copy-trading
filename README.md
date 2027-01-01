@@ -69,6 +69,7 @@ Copy traders on Polymarket and Kalshi.
 - [Kreo](https://enter.kreo.app/) - Copy trading and wallet tracking for Polymarket and Kalshi.
 - [PolyTrack](https://www.polytrackhq.app) - Polymarket whale tracker with alerts and copy trading.
 - [Ratio](https://ratio.you) - Social app that shows the live positions of Polymarket traders and copies them in one tap.
+- [PolyQuant](https://polyquant.vip) - Non-custodial Polymarket copy trading that ranks wallets by how well they can be copied, starts every copy on paper, and goes live only within a cap per trade and a daily budget you set.
 
 ## Stocks and Multi-Asset
 
