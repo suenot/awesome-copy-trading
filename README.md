@@ -44,7 +44,7 @@ Positions on these venues are public, so you can follow any wallet, not only tra
 - [Copin](https://copin.io) - Analyzes on-chain perpetual traders and copies the ones you select.
 - [Dexly](https://dexly.trade/) - Self-custodial Hyperliquid terminal with copy trading.
 - [pvp.trade](https://pvp.trade/) - Telegram trading for groups, where you copy or countertrade your friends.
-- [DexTrading](https://dextrading.com/copy-trade/hyperliquid) - Copies Hyperliquid and Aster traders one by one, or as a group that opens a position only when several of them agree.
+- [DexTrading](https://dextrading.com/copy-trade/hyperliquid) - Copies traders of Hyperliquid and Aster perpetuals and of Solana, BNB Chain, Base and Ethereum tokens, one by one or as a group that trades only when several of them agree.
 - [HyperWhale](https://hyperwhale.xyz) - Hyperliquid whale tracker with one-click copying and counter-trading.
 - [Mira](https://mirafinance.xyz) - Copies Hyperliquid traders picked by its research team, as strategies you combine into a portfolio and run from your own account.
 
