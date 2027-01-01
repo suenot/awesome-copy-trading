@@ -91,6 +91,7 @@ Copy trading that works through forex and CFD brokers.
 - [Darwinex](https://www.darwinex.com) - Broker and asset manager that lets investors back the strategies of its traders.
 - [DupliTrade](https://duplitrade.com/) - Repeats the trades of chosen strategy providers in your brokerage account.
 - [Signal Start](https://www.signalstart.com) - Platform for receiving and providing forex signals.
+- [RIC Forex](https://ricforex.com/en/) - Copies trades from two in-house trading robots, SmartStrike (gold, indices, Bitcoin) and Sniper (gold only), to a MetaTrader 5 account in your name at your own broker, with a stop-loss on every trade and a free 14-day demo first.
 
 ## Trade Copiers
 
